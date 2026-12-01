@@ -5,6 +5,10 @@
 
 A fast, modern API for geocoding UK postcodes built with FastAPI.
 
+**Current Manager:** Sandeep Thapa
+
+**Dependency uprevs:** monthly, on the first working day of the month. Review and merge the Dependabot PRs, tag, deploy, then check the build and deploy for errors.
+
 ## Features
 
 - **⚡ Fast**: All postcode data loaded into memory for instant O(1) lookups
